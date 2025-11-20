@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="newcalculator.css">
+  </head>
+  <body>
+    <div class="wrapper">
+      <form name="cal" class="parent">
+        <input type="text" id="display" placeholder="0" />
+
+        <br />
+        <div class="button-box">
+          <input type="button" class="btn" id="7" value="7" />
+          <input type="button" class="btn" id="8" value="8" />
+          <input type="button" class="btn" id="9" value="9" />
+          <input type="button" class="btn" id="-" value="-" />
+          <br />
+          <input type="button" class="btn" id="4" value="4" />
+          <input type="button" class="btn" id="5" value="5" />
+          <input type="button" class="btn" id="6" value="6" />
+          <input type="button" class="btn" id="/" value="/" />
+          <br />
+          <input type="button" class="btn" id="1" value="1" />
+          <input type="button" class="btn" id="2" value="2" />
+          <input type="button" class="btn" id="3" value="3" />
+          <input type="button" class="btn" id="*" value="*" />
+          <br />
+          <input type="button" class="btn" id="." value="." />
+          <input type="button" class="btn" id="0" value="0" />
+          <input
+            type="button"
+            class="btn"
+            id="="
+            value="="
+            onclick="calculate()"
+          />
+          <input type="button" class="btn" id="+" value="+" />
+          <br />
+        </div>
+      </form>
+    </div>
+    <script src="newcalculator.js"></script>
+  </body>
+</html>
